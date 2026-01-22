@@ -1,0 +1,44 @@
+[]2025-11-27 17:49:11 - Incoming update from: 91.108.5.54
+2025-11-27 17:49:11 - Message from chat 559808262: /start
+2025-11-27 17:50:01 - Incoming update from: 91.108.5.54
+2025-11-27 17:50:01 - Callback from chat 559808262: reply_user_1763969868289_5b9ayf22i
+2025-11-27 17:50:01 - Set reply state for user: user_1763969868289_5b9ayf22i
+2025-11-27 17:50:06 - Incoming update from: 91.108.5.54
+2025-11-27 17:50:06 - Message from chat 559808262: Добрый вечер
+2025-11-27 17:50:06 - Reply sent to user: user_1763969868289_5b9ayf22i
+2025-11-28 08:03:47 - Incoming update from: 91.108.5.54
+2025-11-28 08:03:47 - Callback from chat 559808262: reply_user_1763969868289_5b9ayf22i
+2025-11-28 08:03:48 - Set reply state for user: user_1763969868289_5b9ayf22i
+2025-11-28 08:03:51 - Incoming update from: 91.108.5.54
+2025-11-28 08:03:51 - Message from chat 559808262: Привет
+2025-11-28 08:03:51 - Reply sent to user: user_1763969868289_5b9ayf22i
+2025-11-28 08:06:48 - Incoming update from: 91.108.5.54
+2025-11-28 08:06:48 - Callback from chat 559808262: reply_user_1762457086040_6os21zytc
+2025-11-28 08:06:49 - Set reply state for user: user_1762457086040_6os21zytc
+2025-11-28 08:06:54 - Incoming update from: 91.108.5.54
+2025-11-28 08:06:54 - Message from chat 559808262: Хуёу
+2025-11-28 08:06:54 - Reply sent to user: user_1762457086040_6os21zytc
+2025-12-08 10:54:20 - Incoming update from: 91.108.5.54
+2025-12-08 10:54:20 - Callback from chat 559808262: reply_user_1765019403012_4gr6txism
+2025-12-08 10:54:21 - Set reply state for user: user_1765019403012_4gr6txism
+2025-12-08 10:54:23 - Incoming update from: 91.108.5.54
+2025-12-08 10:54:23 - Message from chat 559808262: Добрый
+2025-12-08 10:54:23 - Reply sent to user: user_1765019403012_4gr6txism
+2026-01-21 18:54:33 - Incoming update from: 174.86.201.16
+2026-01-21 18:54:33 - Unauthorized IP: 174.86.201.16
+2026-01-21 18:54:35 - Incoming update from: 84.37.11.28
+2026-01-21 18:54:35 - Unauthorized IP: 84.37.11.28
+2026-01-21 18:54:40 - Incoming update from: 199.120.15.147
+2026-01-21 18:54:40 - Unauthorized IP: 199.120.15.147
+2026-01-22 00:15:06 - Incoming update from: 104.203.41.146
+2026-01-22 00:15:06 - Unauthorized IP: 104.203.41.146
+2026-01-22 00:15:12 - Incoming update from: 47.145.241.132
+2026-01-22 00:15:12 - Unauthorized IP: 47.145.241.132
+2026-01-22 00:15:13 - Incoming update from: 45.41.174.91
+2026-01-22 00:15:13 - Unauthorized IP: 45.41.174.91
+2026-01-22 07:23:46 - Incoming update from: 45.131.216.83
+2026-01-22 07:23:46 - Unauthorized IP: 45.131.216.83
+2026-01-22 07:23:51 - Incoming update from: 45.41.139.75
+2026-01-22 07:23:51 - Unauthorized IP: 45.41.139.75
+2026-01-22 07:23:55 - Incoming update from: 23.26.208.201
+2026-01-22 07:23:55 - Unauthorized IP: 23.26.208.201

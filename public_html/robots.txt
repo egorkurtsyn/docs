@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config.php
+Disallow: /telegram_bot.php
+
+Sitemap: https://составление-документов.рф/sitemap.xml
